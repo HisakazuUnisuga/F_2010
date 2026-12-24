@@ -21,10 +21,13 @@ RFIDの認証と距離センサで風呂場の扉の開閉検知から，入浴�
 
 入浴時間のデータは常に蓄積しており，過去のデータからその人の平均入浴時間を算出し，異常な入浴時間の時にユーザーのスマホに通知がきます．
 
+![IoT Device](images/iot-device.jpg)
+
 <p float="left">
-  <img src="frontend/static/bath4.png" width="200" />
-  <img src="frontend/static/bath3.png" width="200" />
-  <img src="frontend/static/bath1.png" width="200" />
+  <img src="images/bath5.png" width="200" />
+  <img src="images/bath4.png" width="200" />
+  <img src="images/bath3.png" width="200" />
+  <img src="images/bath1.png" width="200" />
 </p>
 
 
@@ -46,30 +49,32 @@ RFIDの認証と距離センサで風呂場の扉の開閉検知から，入浴�
 * アプリ側<br/>
 <p display="flex">
   <div>1. QRコードからデバイスを登録</div>  <br/>
+  <div><img src="images/qrread.jpg" width="350" /></div>
 </P><br/>
 <p float="left">
   <div>2. IoTデバイスが作るアクセスポイントに接続し，IoTデバイスのネットワークを設定（Alex◯方式）  </div><br/>
-  <img src="frontend/static/wifi.png" width="350" />
+  <img src="images/wificonnectview.jpg" width="350" />
 </p><br/>
 <p float="left">
   <div>3. アプリから現在の入浴状況を確認できます  </div>  <br/>
   <p float="left">
-    <img src="frontend/static/bath4.png" width="350" />
-    <img src="frontend/static/bath3.png" width="350" />
+    <img src="images/bath4.png" width="350" />
+    <img src="images/bath3.png" width="350" />
   </p>
 </p><br/>
 <p float="left">
   <div>4. 異常事態発生時には，通知が来ます  </div>  <br/>
-  <img src="frontend/static/notif.png" width="350" />
+  <img src="images/announce.png" width="350" />
 </p><br/>
 
 * デバイス側  <br/>
 <p float="left">
   <div>1, 入浴時にRFIDタグをかざしてもらうだけです！</div><br/>
+  <img src="images/touch.png" width="350" />
 </p><br/>
 <p float="left">
   <div>2. 異常時はIoTデバイスからもブザーが鳴り，本人にも通知され誤検知を防ぎます.</div><br/>
-  <img src="frontend/static/device.png" width="350" />
+  <img src="images/deviceview.jpg" width="350" />
 </p>
 
 ### 今後の展望

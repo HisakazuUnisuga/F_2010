@@ -1,7 +1,7 @@
 # 安心ふろ〜（IoTデバイス）
 ## 製品概要
 ### 画像（設置後の様子）
-![IoT Device](https://user-images.githubusercontent.com/49345024/98411801-10a22600-20ba-11eb-8396-64ec01ce0d45.jpg)
+![IoT Device](../images/iot-device.jpg)
 
 ### IoTデバイスの役割
 1. 入浴時間を監視・Webサーバ（PHP・DBサーバ）上に記録すること
@@ -26,10 +26,10 @@ integration.inoがデプロイ用プログラムです。その他のプログ�
 
 ## 設計
 ### 簡易版フローチャート
-![フローチャート_簡易](https://user-images.githubusercontent.com/49345024/98449897-26c3eb00-217b-11eb-8ee8-8c8841878b32.png)
+![フローチャート_簡易](../images/flowchart-simple.png)
 
 ### 回路図
-![回路図](https://user-images.githubusercontent.com/49345024/98411871-30d1e500-20ba-11eb-8048-7a1ccf5b606c.jpg)
+![回路図](../images/circuit.jpg)
 
 ### 物品リスト
 https://www.notion.so/72437c29007544b48976c7b452898bb6?v=5f4ae2c5bcf64ef59f31a0458f2d1865
@@ -39,4 +39,4 @@ wifimanager: https://github.com/zhouhan0126/WIFIMANAGER-ESP32 \
 i2clcd: https://www.denshi.club/cookbook/arduino/esp32/esp32-7-i2clcd.html
 
 ### 補足資料（フローチャート完全版）
-![フローチャート](https://user-images.githubusercontent.com/49345024/98411852-244d8c80-20ba-11eb-8cf8-9a81edf446f5.jpg)
+![フローチャート](../images/flowchart.jpg)
