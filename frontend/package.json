@@ -1,0 +1,25 @@
+{
+  "name": "AnshinFurow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.12.2",
+    "@nuxtjs/onesignal": "^3.0.0-beta.16",
+    "@nuxtjs/pwa": "^3.0.2",
+    "chart.js": "^2.9.4",
+    "core-js": "^3.6.5",
+    "cross-env": "^7.0.2",
+    "nuxt": "^2.14.6",
+    "vue-chartjs": "^3.5.1",
+    "vue-qrcode-reader": "^2.3.14"
+  },
+  "devDependencies": {
+    "@nuxtjs/vuetify": "^1.11.2"
+  }
+}
